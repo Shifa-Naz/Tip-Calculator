@@ -1,0 +1,6 @@
+print("wlecme to the tip calculator")
+bill = int(input("What was the total bill :"))
+tip = int(input("how much tip would you like to give ? 10,12,15"))
+input("How many people to split the bill :")
+given_tip_is = tip / 100 * bill + bill
+print(given_tip_is)
